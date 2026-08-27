@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+
+# Runtime data store (generated on first run)
+server/data/
+
+.DS_Store

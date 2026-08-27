@@ -1,0 +1,22 @@
+{
+  "name": "singeasy",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SingEasy - a simple song-practice list app",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,magenta \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --workspace server",
+    "dev:client": "npm run dev --workspace client",
+    "build": "npm run build --workspace client",
+    "start:server": "npm run start --workspace server",
+    "typecheck": "npm run typecheck --workspace client",
+    "lint": "npm run lint --workspace client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

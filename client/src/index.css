@@ -1,0 +1,165 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #241b45 0%, #120d24 55%, #0a0716 100%);
+  color: #ece9f7;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  font-size: 1.6rem;
+}
+
+.hero p {
+  margin: 0 0 28px;
+  color: #b7b1d6;
+}
+
+.add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-form input {
+  flex: 1 1 160px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #3a3170;
+  background: #1a1436;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.add-form input:focus {
+  outline: 2px solid #a855f7;
+}
+
+.add-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.add-form button:hover {
+  filter: brightness(1.08);
+}
+
+.error {
+  color: #ff8098;
+  margin: 0 0 16px;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  color: #9d97c2;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.muted {
+  color: #9d97c2;
+}
+
+.song-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.song-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #191333;
+  border: 1px solid #2c2456;
+}
+
+.song-list li.practiced {
+  opacity: 0.6;
+}
+
+.song-list li.practiced .song-text strong {
+  text-decoration: line-through;
+}
+
+.song-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.song-main input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #a855f7;
+}
+
+.song-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.song-text em {
+  color: #9d97c2;
+  font-style: normal;
+  font-size: 0.85rem;
+}
+
+.delete {
+  border: none;
+  background: transparent;
+  color: #766fa0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.delete:hover {
+  background: #2c2456;
+  color: #ff8098;
+}
